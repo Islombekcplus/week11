@@ -80,7 +80,7 @@ void symmetric(const double matrix[][Max], int row) {
 }
 
 int main() {
-   /* const int rows=5;
+    const int rows=5;
     double m[rows][SIZE]={
     {1,2,3,4},
     {5,6,7,8},
@@ -175,7 +175,7 @@ int main() {
 
     int nn;
     cout << "enter the number of grades: ";
-    cin << nn;
+    cin >> nn;
     string gradesStr;
     cout << "enter grades: ";
     cin >> gradesStr;
@@ -197,7 +197,7 @@ int main() {
     cout << "minimum value is: "<< mingrade << endl;
     cout << "maximum value is: "<< maxgrade << endl;
     cout << "average is: "<< avg << endl;
-*/
+
     //problem 9
 
     int mm;
@@ -227,6 +227,20 @@ int main() {
 
     // problem 10
 
-
+    vector<int> numberss;
+    int numm;
+    cout << "enter the number of numbers: ";
+    while (cin >> numm) {
+        numberss.push_back(numm);
+    }
+    vector<int> result;
+    for (int i = 0; i < numberss.size(); i++) {
+        if (numberss[i]<numberss[i-1]&& numberss[i]<numberss[i+1]) {
+            result.push_back(numberss[i]);
+        }
+    }
+    for (int x : result) {
+        cout << x << " ";
+    }
     return 0;
 }
