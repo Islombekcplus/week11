@@ -1,4 +1,7 @@
+#include <algorithm>
 #include <iostream>
+#include <vector>
+#include <limits>
 using namespace std;
 
 const int SIZE= 4;
@@ -67,7 +70,6 @@ void avarageColumn(const double m[][Max], int row,int column){
 void symmetric(const double matrix[][Max], int row) {
     for (int i = 0; i < row; i++) {
         for (int j = 0; j < row; j++) {
-            matrix[i][j];
             if (matrix[i][j] == matrix[j][i]) {
                 cout<< "symmetric" << endl;
             } else {
@@ -78,7 +80,7 @@ void symmetric(const double matrix[][Max], int row) {
 }
 
 int main() {
-    const int rows=5;
+   /* const int rows=5;
     double m[rows][SIZE]={
     {1,2,3,4},
     {5,6,7,8},
@@ -169,7 +171,61 @@ int main() {
     cout<< " the matrix is ";
     symmetric(matrih,y);
 
+    // problem 8
 
+    int nn;
+    cout << "enter the number of grades: ";
+    cin << nn;
+    string gradesStr;
+    cout << "enter grades: ";
+    cin >> gradesStr;
+
+    vector<int> grades;
+    for (char ch : gradesStr) {
+        grades.push_back(ch-'0');
+    }
+    int mingrade= numeric_limits<int>::max();
+    int maxgrade= numeric_limits<int>::min();
+    double sum= 0;
+    for ( int g : grades) {
+        if (g< mingrade) mingrade =g;
+        if (g>maxgrade) maxgrade = g;
+        sum+= g;
+    }
+
+    double avg= sum/nn;
+    cout << "minimum value is: "<< mingrade << endl;
+    cout << "maximum value is: "<< maxgrade << endl;
+    cout << "average is: "<< avg << endl;
+*/
+    //problem 9
+
+    int mm;
+    cout << "enter the number of numbers: ";
+    cin >> mm;
+    vector<int> numbers;
+    for (int i = 0; i < mm; i++) {
+        int num;
+        cin >> num;
+        if (num > 0) {
+            numbers.push_back(num);
+        }else {
+
+        }
+    }
+    if (!numbers.empty()) {
+        sort(numbers.begin(), numbers.end());
+
+        cout << "Output: ";
+        for (int num : numbers) {
+            cout << num << " ";
+        }
+        cout << endl;
+    } else {
+        cout << "Output:" << endl;
+    }
+
+    // problem 10
 
 
     return 0;
