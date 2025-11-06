@@ -240,7 +240,7 @@ int main() {
         }
     }
     for (int x : result) {
-        cout << x << " ";
+        cout << x << "  ";
     }
     return 0;
 }
